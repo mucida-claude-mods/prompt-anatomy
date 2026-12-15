@@ -1,4 +1,4 @@
-# prompt-checklist
+# prompt-anatomy
 
 A Claude Code skill that checks your prompt **before** you run it. It grades the draft on 9 items, shows in red what is missing or vague, asks at most 3 questions, and hands back a finished prompt to copy or run.
 
@@ -26,16 +26,16 @@ Then it asks what it cannot work out, writes the finished prompt, and lists what
 
 ## Install
 
-As a plugin, at the prompt of a Claude Code terminal session (the command becomes `/prompt-checklist:prompt`):
-
-```
-/plugin install prompt-checklist --marketplace mucida-claude-mods/prompt-checklist
-```
-
-Only the skill, from a shell (the command stays `/prompt`):
+From a shell. The command is `/prompt`:
 
 ```bash
-npx skills add mucida-claude-mods/prompt-checklist
+npx skills add mucida-claude-mods/prompt-anatomy
+```
+
+Or as a plugin, at the prompt of a Claude Code terminal session. Plugins prefix their commands, so here it becomes `/prompt-anatomy:prompt`:
+
+```
+/plugin install prompt-anatomy --marketplace mucida-claude-mods/prompt-anatomy
 ```
 
 ## The 9 items
