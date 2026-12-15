@@ -1,0 +1,9 @@
+{
+  "name": "prompt-checklist",
+  "version": "0.1.0",
+  "description": "Checks a prompt against 9 items, shows in red what is missing or vague, and hands back a finished version.",
+  "author": { "name": "Lucas Mucida", "url": "https://github.com/mucida-claude-mods" },
+  "repository": "https://github.com/mucida-claude-mods/prompt-checklist",
+  "license": "MIT",
+  "keywords": ["prompt", "prompt-engineering", "checklist", "skill"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "prompt-checklist",
+  "owner": { "name": "Lucas Mucida" },
+  "metadata": { "description": "prompt-checklist: a Claude Code skill that checks and rewrites your prompt before you run it." },
+  "plugins": [
+    {
+      "name": "prompt-checklist",
+      "source": "./",
+      "description": "Checks a prompt against 9 items, shows in red what is missing or vague, and hands back a finished version."
+    }
+  ]
+}
