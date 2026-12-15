@@ -77,11 +77,9 @@ write me a modern landing page for my bakery
 
 **After** (shortened)
 
-```text
-Build a modern, one-page landing page for my bakery. The main goal is to get visitors to order by WhatsApp. Use a warm, minimal style. Sections: hero with an "Order on WhatsApp" button, featured products, about the bakery, opening hours and address, and a footer with contact links. It must look good on phones first and load fast.
-
-I haven't supplied the real name, menu or photos, so use clearly marked placeholders. Deliver a single self-contained HTML file. It's done when the page opens without errors, the WhatsApp button is visible without scrolling on a phone, and every placeholder is listed at the end of your reply.
-```
+> Build a modern, one-page landing page for my bakery. The main goal is to get visitors to order by WhatsApp. Use a warm, minimal style. Sections: hero with an "Order on WhatsApp" button, featured products, about the bakery, opening hours and address, and a footer with contact links. It must look good on phones first and load fast.
+>
+> I haven't supplied the real name, menu or photos, so use clearly marked placeholders. Deliver a single self-contained HTML file. It's done when the page opens without errors, the WhatsApp button is visible without scrolling on a phone, and every placeholder is listed at the end of your reply.
 
 It also listed what it assumed: ordering by WhatsApp, a single HTML file, and no real content yet.
 

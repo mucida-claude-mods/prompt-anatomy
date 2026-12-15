@@ -77,13 +77,11 @@ faz um relatório legal das vendas do mês
 
 **Depois**
 
-```text
-Faz um relatório das vendas de novembro de 2026, por produto, comparando com outubro de 2026. O leitor sou eu, para acompanhar o mês: quero ver rapidamente o que cresceu, o que caiu e quanto cada produto pesou no total. Usa só os dados que eu colar nesta conversa; se faltar algum campo, me avisa em vez de estimar.
-
-Formato: uma tabela com um produto por linha, colunas de vendas em outubro e em novembro, variação percentual e participação no total do mês; depois, um parágrafo com os três destaques.
-
-Está certo quando a soma dos produtos bate com o total do mês e cada variação foi calculada sobre outubro.
-```
+> Faz um relatório das vendas de novembro de 2026, por produto, comparando com outubro de 2026. O leitor sou eu, para acompanhar o mês: quero ver rapidamente o que cresceu, o que caiu e quanto cada produto pesou no total. Usa só os dados que eu colar nesta conversa; se faltar algum campo, me avisa em vez de estimar.
+>
+> Formato: uma tabela com um produto por linha, colunas de vendas em outubro e em novembro, variação percentual e participação no total do mês; depois, um parágrafo com os três destaques.
+>
+> Está certo quando a soma dos produtos bate com o total do mês e cada variação foi calculada sobre outubro.
 
 Ela também listou o que supôs: quem lê, o mês, que os dados vêm colados na conversa e o critério de sucesso.
 
